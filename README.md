@@ -1,20 +1,23 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
-</div>
+# Minimalist Responsive Portfolio
 
-# Run and deploy your AI Studio app
+Vite + React + TypeScript + Tailwind CSS portfolio featuring full-viewport horizontal scrolling on computers (`>= 1025px`) and touch-friendly vertical scrolling on tablets (`641px–1024px`) and cellphones (`<= 640px`).
 
-This contains everything you need to run your app locally.
-
-View your app in AI Studio: https://ai.studio/apps/a1e51e35-3b54-40a2-b7f8-db02041069e2
-
-## Run Locally
-
-**Prerequisites:**  Node.js
-
+## Run Locally in VS Code
 
 1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+   ```bash
+   npm install
+   ```
+2. Add your portrait photo to `public/profile.jpg` (optional — a minimalist `JL` fallback appears if omitted).
+3. Start the dev server:
+   ```bash
+   npm run dev
+   ```
+4. Build for production:
+   ```bash
+   npm run build
+   ```
+
+## Deploy
+
+Push this folder to GitHub and import the repository in **Vercel** or **Netlify** (Build command: `npm run build`, Output directory: `dist`).
