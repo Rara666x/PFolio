@@ -3,101 +3,275 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Your Name | Developer Portfolio</title>
+  <title>Jomari A. Lapeciros | Web Designer &amp; Creative Designer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Caveat:wght@700&family=Inter:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600&display=swap"
+    rel="stylesheet"
+  />
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
+  <!-- Fixed Top Navbar -->
   <header class="navbar">
-    <a href="#home" class="logo">JOMARI<span>.</span></a>
-    <button class="menu-toggle" aria-label="Toggle navigation">☰</button>
-    <nav class="nav-links">
-      <a href="#projects">Projects</a>
-      <a href="#skills">Skills</a>
-      <a href="#contact">Contact</a>
+    <a href="#me" class="brand" data-slide="0">Web Designer &amp; Creative Designer</a>
+    <nav class="nav-links" aria-label="Primary navigation">
+      <a href="#me" data-slide="0" class="active">Me</a>
+      <a href="#experience" data-slide="1">Experience</a>
+      <a href="#works" data-slide="2">Works</a>
+      <a href="#contact" data-slide="3">Contact</a>
+      <a href="#about" data-slide="4">About</a>
     </nav>
   </header>
 
-  <main>
-    <section id="home" class="hero">
-      <p class="eyebrow">Full-Stack Developer &amp; UI Designer</p>
-      <h1>Building clean, fast web applications.</h1>
-      <p class="subtitle">
-        I design and engineer responsive interfaces, scalable backends, and practical digital tools.
-      </p>
-      <div class="cta-group">
-        <a href="#projects" class="btn primary">View Projects</a>
-        <a href="#contact" class="btn secondary">Get in Touch</a>
+  <!-- Horizontal Scroll Container -->
+  <main class="horizontal-track" id="track">
+
+    <!-- PANEL 1: ME -->
+    <section id="me" class="panel panel-hero">
+      <div class="hero-inner">
+        <div class="portrait-frame">
+          <!-- Place your photo inside an /assets folder and update the filename -->
+          <img src="assets/portrait.jpg" alt="Jomari Portrait" onerror="this.style.display='none'" />
+          <span class="portrait-fallback">Jomari Portrait</span>
+        </div>
+
+        <h1 class="outline-wordmark" aria-label="JOMARI">
+          JOMARI<sup class="copyright-mark">&copy;</sup>
+        </h1>
       </div>
     </section>
 
-    <section id="projects" class="section">
-      <h2>Featured Projects</h2>
-      <div class="grid">
-        <article class="card">
-          <h3>E-Commerce Storefront</h3>
-          <p>Responsive storefront with role-based admin dashboard, product management, and modal authentication.</p>
-          <div class="tags">
-            <span>React</span><span>PHP</span><span>Tailwind</span>
+    <!-- PANEL 2: EXPERIENCE -->
+    <section id="experience" class="panel panel-experience">
+      <div class="section-header">
+        <p class="mono-kicker">02 / ARCHITECTURE</p>
+        <h2>EXPERIENCE</h2>
+      </div>
+
+      <div class="timeline">
+        <div class="timeline-row left">
+          <div class="timeline-content">
+            <p class="mono-meta">01 / FOUNDATION &middot; 2018 &ndash; 2020</p>
+            <h3>INTERNET CAFE<br />ATTENDANT</h3>
+            <p class="mono-desc">
+              HARDWARE DIAGNOSTICS, LOCAL AREA NETWORK TOPOLOGY, TERMINAL MAINTENANCE &amp; FOUNDATIONAL SYSTEMS.
+            </p>
           </div>
-          <div class="card-links">
-            <a href="https://github.com/yourusername/project-one" target="_blank" rel="noopener">GitHub</a>
-            <a href="https://your-demo-link.com" target="_blank" rel="noopener">Live Demo</a>
+          <span class="timeline-dot"></span>
+          <div class="timeline-spacer"></div>
+        </div>
+
+        <div class="timeline-row right">
+          <div class="timeline-spacer"></div>
+          <span class="timeline-dot"></span>
+          <div class="timeline-content">
+            <p class="mono-meta">02 / SCALE &middot; 2020 &ndash; 2022</p>
+            <h3>ADS MANAGER</h3>
+            <p class="mono-desc">
+              PAID CUSTOMER ACQUISITION, ALGORITHMIC BUDGET DISTRIBUTION, CTR TESTING &amp; REAL-TIME ANALYTICS.
+            </p>
+          </div>
+        </div>
+
+        <div class="timeline-row left">
+          <div class="timeline-content">
+            <p class="mono-meta">03 / VISUAL DIRECTION &middot; 2022 &ndash; PRESENT</p>
+            <h3>THUMBNAIL EDITOR</h3>
+            <p class="mono-desc">
+              VISUAL PSYCHOLOGY, COMPOSITION THEORY, HIGH-RETENTION GRAPHIC HOOKS &amp; COLOR GRADING.
+            </p>
+          </div>
+          <span class="timeline-dot"></span>
+          <div class="timeline-spacer"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PANEL 3: WORKS -->
+    <section id="works" class="panel panel-works">
+      <div class="works-grid">
+        <!-- Left Black Card -->
+        <article class="bento-card card-dark">
+          <div class="card-top">
+            <h2>ENGINEERED<br />SYSTEMS AND DESIGNS</h2>
+            <p class="card-lead-dark">Design. Code. Full-Stack Architect.</p>
+            <p class="card-copy-dark">
+              A bespoke digital studio focused on scalable platforms and interactive experiences.
+              Explore selected projects, technology stack, and capabilities.
+            </p>
+          </div>
+
+          <div class="stamp-wrapper">
+            <div class="confidential-stamp">CONFIDENTIAL</div>
+          </div>
+
+          <div class="card-bottom">
+            <p class="tools-label">KEY TOOLS</p>
+            <div class="tools-row">
+              <span class="tool-badge">Figma</span>
+              <span class="tool-badge pill">PHP</span>
+              <span class="tool-badge box">JS</span>
+              <span class="tool-badge box">Ps</span>
+              <span class="tool-badge box">Ai</span>
+              <span class="tool-badge">Canva</span>
+            </div>
+
+            <div class="dark-footer-links">
+              <a href="mailto:lapeciros.jomari28@gmail.com">lapeciros.jomari28@gmail.com</a>
+              <a href="https://www.linkedin.com/in/jomari-lapeciros-148146366/" target="_blank" rel="noopener">LinkedIn</a>
+              <a href="https://github.com/Rara666x" target="_blank" rel="noopener">GitHub</a>
+            </div>
           </div>
         </article>
 
-        <article class="card">
-          <h3>Inventory &amp; POS System</h3>
-          <p>Point-of-sale and stock tracking application built to automate daily sales reporting and alerts.</p>
-          <div class="tags">
-            <span>JavaScript</span><span>MySQL</span><span>CSS</span>
+        <!-- Right White Card -->
+        <article class="bento-card card-light">
+          <div class="card-top">
+            <h2>RISE TO THE TOP</h2>
+            <p class="card-lead-light">
+              Weaving frontend art with backend logic to deliver clean digital products.
+            </p>
+            <p class="card-copy-light">
+              Crafting performant web experiences, blending design precision with robust
+              engineering. Explore detailed capabilities.
+            </p>
           </div>
-          <div class="card-links">
-            <a href="https://github.com/yourusername/project-two" target="_blank" rel="noopener">GitHub</a>
-            <a href="https://your-demo-link.com" target="_blank" rel="noopener">Live Demo</a>
-          </div>
-        </article>
 
-        <article class="card">
-          <h3>Document Archive System</h3>
-          <p>QR-indexed web portal with fast search filtering, analytics widgets, and user access control.</p>
-          <div class="tags">
-            <span>PHP</span><span>SQL</span><span>UI/UX</span>
-          </div>
-          <div class="card-links">
-            <a href="https://github.com/yourusername/project-three" target="_blank" rel="noopener">GitHub</a>
-            <a href="https://your-demo-link.com" target="_blank" rel="noopener">Live Demo</a>
+          <!-- Radar Chart -->
+          <div class="radar-wrap">
+            <svg viewBox="0 0 420 320" class="radar-svg" role="img" aria-label="Capabilities radar chart">
+              <!-- Concentric Pentagon Grids -->
+              <polygon points="210,55 314.6,131 274.7,254 145.3,254 105.4,131" class="grid-ring" />
+              <polygon points="210,82.5 288.5,139.5 258.5,231.8 161.5,231.8 131.5,139.5" class="grid-ring" />
+              <polygon points="210,110 262.3,148 242.3,209.5 177.7,209.5 157.7,148" class="grid-ring" />
+              <polygon points="210,137.5 236.2,156.5 226.2,187.3 193.8,187.3 183.8,156.5" class="grid-ring" />
+
+              <!-- Axis Spokes -->
+              <line x1="210" y1="165" x2="210" y2="55" class="grid-axis" />
+              <line x1="210" y1="165" x2="314.6" y2="131" class="grid-axis" />
+              <line x1="210" y1="165" x2="274.7" y2="254" class="grid-axis" />
+              <line x1="210" y1="165" x2="145.3" y2="254" class="grid-axis" />
+              <line x1="210" y1="165" x2="105.4" y2="131" class="grid-axis" />
+
+              <!-- Skill Data Shape -->
+              <polygon points="210,68 310.4,132.4 260.4,234.4 154.4,241.5 136.8,141.2" class="radar-area" />
+
+              <!-- Vertex Dots -->
+              <circle cx="210" cy="68" r="4" class="radar-dot" />
+              <circle cx="310.4" cy="132.4" r="4" class="radar-dot" />
+              <circle cx="260.4" cy="234.4" r="4" class="radar-dot" />
+              <circle cx="154.4" cy="241.5" r="4" class="radar-dot" />
+              <circle cx="136.8" cy="141.2" r="4" class="radar-dot" />
+            </svg>
+
+            <span class="radar-label lbl-top">BACK END</span>
+            <span class="radar-label lbl-tr">UI/UX</span>
+            <span class="radar-label lbl-br">DESIGNER</span>
+            <span class="radar-label lbl-bl">WEB ARCHITECTURE</span>
+            <span class="radar-label lbl-tl">Adaptability</span>
           </div>
         </article>
       </div>
     </section>
 
-    <section id="skills" class="section">
-      <h2>Tech Stack</h2>
-      <ul class="skills-list">
-        <li>HTML5 &amp; CSS3</li>
-        <li>JavaScript / TypeScript</li>
-        <li>React &amp; Tailwind CSS</li>
-        <li>Node.js &amp; PHP</li>
-        <li>MySQL &amp; SQL</li>
-        <li>Git &amp; GitHub</li>
-        <li>Figma &amp; UI Design</li>
-      </ul>
-    </section>
+    <!-- PANEL 4: CONTACT -->
+    <section id="contact" class="panel panel-contact">
+      <div class="contact-grid">
+        <div class="contact-intro">
+          <h2>
+            Let's engineer<br />
+            something <span class="script-accent">exceptional.</span>
+          </h2>
+          <p class="contact-sub">
+            Currently accepting new projects for Q3.<br />
+            Reach out to discuss architecture, design, or full-stack development.
+          </p>
+          <a href="mailto:lapeciros.jomari28@gmail.com" class="contact-email">
+            lapeciros.jomari28@gmail.com
+          </a>
+        </div>
 
-    <section id="contact" class="section contact">
-      <h2>Let's Work Together</h2>
-      <p>Open for freelance projects, remote roles, and technical collaborations.</p>
-      <div class="cta-group">
-        <a href="mailto:your.email@example.com" class="btn primary">Email Me</a>
-        <a href="https://github.com/yourusername" target="_blank" rel="noopener" class="btn secondary">GitHub</a>
-        <a href="https://linkedin.com/in/yourusername" target="_blank" rel="noopener" class="btn secondary">LinkedIn</a>
+        <form class="contact-form" id="contactForm">
+          <label class="field">
+            <span>NAME</span>
+            <input type="text" name="name" placeholder="Name" required />
+          </label>
+
+          <label class="field">
+            <span>EMAIL ADDRESS</span>
+            <input type="email" name="email" placeholder="Email Address" required />
+          </label>
+
+          <label class="field">
+            <span>PROJECT DETAILS</span>
+            <textarea name="details" rows="3" placeholder="Project Details" required></textarea>
+          </label>
+
+          <div class="form-actions">
+            <span class="form-status" id="formStatus" aria-live="polite"></span>
+            <button type="submit" class="submit-btn">SUBMIT</button>
+          </div>
+        </form>
       </div>
     </section>
+
+    <!-- PANEL 5: ABOUT & SKILLS -->
+    <section id="about" class="panel panel-about">
+      <div class="about-inner">
+        <div class="skills-banner">
+          <h2 class="outline-skills">SKILLS</h2>
+        </div>
+
+        <div class="about-columns">
+          <div>
+            <p class="col-kicker">METHODOLOGY</p>
+            <h3>Architectural Precision</h3>
+            <p class="col-copy">
+              Synthesizing scalable frontend ecosystems with resilient backend systems. Prioritizing
+              strict type safety, modular design systems, and rapid responsive rendering.
+            </p>
+          </div>
+
+          <div>
+            <p class="col-kicker">PHILOSOPHY</p>
+            <h3>Form Follows Function</h3>
+            <p class="col-copy">
+              Eliminating superfluous clutter in favor of high visual contrast, deliberate negative
+              space, and micro-interactions that communicate system state intuitively.
+            </p>
+          </div>
+
+          <div>
+            <p class="col-kicker">CONNECT</p>
+            <h3>Get In Touch</h3>
+            <p class="col-copy">
+              Open for technical leadership, enterprise consulting, and high-impact digital ventures.
+            </p>
+            <a href="mailto:lapeciros.jomari28@gmail.com" class="col-email">
+              lapeciros.jomari28@gmail.com
+            </a>
+            <p class="col-location">Manila, Philippines / Remote</p>
+          </div>
+        </div>
+
+        <footer class="about-footer">
+          <div class="legal-links">
+            <a href="#about">Terms of Service</a>
+            <a href="#about">Privacy Policy</a>
+          </div>
+          <p>Jomari A. Lapeciros &copy; 2026</p>
+        </footer>
+      </div>
+    </section>
+
   </main>
 
-  <footer>
-    <p>&copy; <span id="year"></span> Your Name. All rights reserved.</p>
-  </footer>
+  <!-- Subtle Horizontal Scroll Indicator -->
+  <div class="scroll-progress-bar" aria-hidden="true">
+    <div class="scroll-progress-fill" id="progressFill"></div>
+  </div>
 
   <script src="script.js"></script>
 </body>
